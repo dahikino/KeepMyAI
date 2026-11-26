@@ -15,6 +15,10 @@
 
 [How It Works](#how-it-works) · [The 5 Pitfalls It Solves](#the-5-real-world-pitfalls-keepmyai-solves) · [Quick Install](#quick-install-linux-macos--windows) · [CLI Reference](#cli-reference) · [Sync Methods](#choosing-your-sync-method) · [Security](#secret-hygiene)
 
+<br />
+
+<img src="./assets/social-preview.png" alt="KeepMyAI — Zero AI Traces in Public Repos, Private Cross-PC Vault" width="100%" />
+
 </div>
 
 ---
