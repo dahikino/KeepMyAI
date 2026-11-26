@@ -1,0 +1,8 @@
+* text=auto
+*.sh text eol=lf
+*.mjs text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+gitignore_global text eol=lf
+vault-gitignore text eol=lf
+*.ps1 text eol=crlf

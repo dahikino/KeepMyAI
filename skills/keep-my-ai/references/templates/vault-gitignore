@@ -1,0 +1,44 @@
+# Private Vault .gitignore
+# 1. Strictly block secrets, credentials, API keys, and tokens — even inside a PRIVATE repo.
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*secret*
+*token*
+*credentials*
+auth.json
+mcp_config.json
+.DS_Store
+node_modules/
+
+# 2. Override ~/.gitignore_global ONLY inside projects/ of this private vault
+# so archived per-project local configs are cleanly tracked here.
+!projects/
+!projects/**
+!projects/**/.agents
+!projects/**/.agents/**
+!projects/**/.agent
+!projects/**/.agent/**
+!projects/**/_agents
+!projects/**/_agents/**
+!projects/**/_agent
+!projects/**/_agent/**
+!projects/**/.claude
+!projects/**/.claude/**
+!projects/**/.codex
+!projects/**/.codex/**
+!projects/**/.cursor
+!projects/**/.cursor/**
+!projects/**/.gemini
+!projects/**/.gemini/**
+!projects/**/.windsurf
+!projects/**/.windsurf/**
+!projects/**/.opencode
+!projects/**/.opencode/**
+!projects/**/.mcp.json
+!projects/**/AGENTS.md
+!projects/**/CLAUDE.md
+!projects/**/GEMINI.md

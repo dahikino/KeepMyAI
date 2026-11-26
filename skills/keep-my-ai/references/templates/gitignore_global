@@ -1,0 +1,26 @@
+# Global Git Ignore — Zero AI Agent Working Files in Any Repository
+# Activated via: git config --global core.excludesFile ~/.gitignore_global
+# IMPORTANT: Omit trailing "/" on folder names so Git ignores BOTH real directories
+# AND symlinks / NTFS junctions pointing into your private vault.
+
+# Agent dot-directories & local workspace metadata
+.agents
+.agent
+_agents
+_agent
+.claude
+.codex
+.cursor
+.gemini
+.windsurf
+.opencode
+.mcp.json
+
+# Local instruction & memory files
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+
+# Local QA / scratch artifacts
+.ergo-qa
+qa-output
